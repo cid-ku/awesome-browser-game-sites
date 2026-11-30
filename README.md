@@ -97,3 +97,7 @@ Free no-signup platform where creators publish their own single-file HTML games,
 ### Elunvi Games  
 https://elunvi.fun/  
 Free browser games, including same-keyboard co-op, tower defense, and touch-friendly number puzzles. Each game page lists the controls and supported devices.
+
+### MiniGameDaily  
+https://minigamedaily.com/  
+Free zero-login daily browser puzzle hub and independent rarity-trivia practice games built with vanilla HTML/CSS/JS, playable instantly on desktop and mobile browsers.
