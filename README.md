@@ -97,3 +97,7 @@ Free no-signup platform where creators publish their own single-file HTML games,
 ### Elunvi Games  
 https://elunvi.fun/  
 Free browser games, including same-keyboard co-op, tower defense, and touch-friendly number puzzles. Each game page lists the controls and supported devices.
+
+### Retro Games Lib  
+https://retrogameslib.com/  
+Free retro console and handheld games in the browser on desktop and mobile, running on EmulatorJS. No ads.
