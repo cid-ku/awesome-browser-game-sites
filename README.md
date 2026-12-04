@@ -97,3 +97,7 @@ Free no-signup platform where creators publish their own single-file HTML games,
 ### Elunvi Games  
 https://elunvi.fun/  
 Free browser games, including same-keyboard co-op, tower defense, and touch-friendly number puzzles. Each game page lists the controls and supported devices.
+
+### Make Browser Games Great Now
+https://mbggn.com/
+Free browser game directory with regularly added indie HTML5 originals and classic web ports. Browse by genre or tag, recommend a game, or submit your own.
