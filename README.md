@@ -97,3 +97,8 @@ Free no-signup platform where creators publish their own single-file HTML games,
 ### Elunvi Games  
 https://elunvi.fun/  
 Free browser games, including same-keyboard co-op, tower defense, and touch-friendly number puzzles. Each game page lists the controls and supported devices.
+
+### XGC Play
+https://xgc.ai/play/
+
+Free no-signup playground of browser games and interactive experiments, including an arcade survival runner, a fishing game, poetry trials, music-making tools, and virtual pets. Pages are in English and Chinese.
