@@ -97,3 +97,7 @@ Free no-signup platform where creators publish their own single-file HTML games,
 ### Elunvi Games  
 https://elunvi.fun/  
 Free browser games, including same-keyboard co-op, tower defense, and touch-friendly number puzzles. Each game page lists the controls and supported devices.
+
+### SnakeRank  
+https://snakerank.app/  
+Free browser Snake game with an indie app leaderboard: play a guest game instantly, sign in only if you want your score to count.
