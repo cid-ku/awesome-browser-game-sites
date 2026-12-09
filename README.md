@@ -18,6 +18,10 @@ Large collection of high-quality Free web games. Includes Action, Adventure, Rac
 https://games.codemeoww.com  
 Free HTML5 browser games playable online. Includes arcade, puzzle, racing, and strategy games.
 
+### AIGameHub  
+https://game.suipce.com  
+Free AI-generated browser games. 450+ open-source and AI-built HTML5 games, playable instantly with no download — Action, Arcade, Puzzle, Racing and more.
+
 ### Poki  
 https://poki.com  
 Popular browser games platform with hundreds of high-quality HTML5 games.
