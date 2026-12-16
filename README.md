@@ -97,3 +97,7 @@ Free no-signup platform where creators publish their own single-file HTML games,
 ### Elunvi Games  
 https://elunvi.fun/  
 Free browser games, including same-keyboard co-op, tower defense, and touch-friendly number puzzles. Each game page lists the controls and supported devices.
+
+### Puzzle Fern
+https://puzzlefern.com/
+26 instant-play browser logic and number puzzle games (Hashi, Slitherlink, Killer Sudoku, Calcudoku, Nonogram, Minesweeper, Word Search), daily puzzles, and zero signups.
