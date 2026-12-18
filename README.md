@@ -97,3 +97,7 @@ Free no-signup platform where creators publish their own single-file HTML games,
 ### Elunvi Games  
 https://elunvi.fun/  
 Free browser games, including same-keyboard co-op, tower defense, and touch-friendly number puzzles. Each game page lists the controls and supported devices.
+
+### Unkrillion  
+https://unkrillion.cc/  
+Free 16-bit HTML5 daily reverse-trivia browser game with a live AI judge, Dual Unlimited mode, silent Chromebook unblocked edition, and 6 free themed packs (Movies, Geography, Sports, Music, and Animals).
