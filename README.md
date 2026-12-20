@@ -100,4 +100,4 @@ Free browser games, including same-keyboard co-op, tower defense, and touch-frie
 
 ### MiniGameDaily  
 https://minigamedaily.com/  
-Free zero-login daily browser puzzle hub and independent rarity-trivia practice games built with vanilla HTML/CSS/JS, playable instantly on desktop and mobile browsers.
+Free zero-login daily & 1,004-prompt endless consensus survey game (CrowdGuess) with 20s rounds, 2x Confidence Bet sky ascent, and async 2-player Mind Meld, built with vanilla HTML/CSS/JS.
