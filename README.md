@@ -97,3 +97,7 @@ Free no-signup platform where creators publish their own single-file HTML games,
 ### Elunvi Games  
 https://elunvi.fun/  
 Free browser games, including same-keyboard co-op, tower defense, and touch-friendly number puzzles. Each game page lists the controls and supported devices.
+
+### PlayFind  
+https://findasmallgametoplay.com/  
+Curated collection of free small browser games that play instantly in the browser, with no download or sign-up. Games are grouped by mood, such as a quick break, cozy, puzzle, mouse-only and touch.
