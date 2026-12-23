@@ -97,3 +97,7 @@ Free no-signup platform where creators publish their own single-file HTML games,
 ### Elunvi Games  
 https://elunvi.fun/  
 Free browser games, including same-keyboard co-op, tower defense, and touch-friendly number puzzles. Each game page lists the controls and supported devices.
+
+### SameRound  
+https://sameroundgames.com/  
+Curated directory of 30 free browser games to play with friends, organized into Same Daily Challenge, Share Results, and Live Rooms with official rule checks and direct creator links.
