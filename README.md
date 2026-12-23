@@ -97,3 +97,7 @@ Free no-signup platform where creators publish their own single-file HTML games,
 ### Elunvi Games  
 https://elunvi.fun/  
 Free browser games, including same-keyboard co-op, tower defense, and touch-friendly number puzzles. Each game page lists the controls and supported devices.
+
+### monkey3three  
+https://monkey3three.com  
+Unblocked browser games hub with 460+ HTML5 games and no login required. Mirrors: https://mathnotes.us.to, https://learnmaths.chickenkiller.com, https://monk.root.sx
