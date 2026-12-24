@@ -97,3 +97,8 @@ Free no-signup platform where creators publish their own single-file HTML games,
 ### Elunvi Games  
 https://elunvi.fun/  
 Free browser games, including same-keyboard co-op, tower defense, and touch-friendly number puzzles. Each game page lists the controls and supported devices.
+
+### WordJump
+https://wordjump.fun
+
+Free daily word ladder puzzle: change one letter at a time to climb from the start word to the target word in as few steps as possible. New puzzle every day, no account needed.
