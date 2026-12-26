@@ -94,6 +94,10 @@ Collection of free browser games for all ages.
 https://arcadelab.ai
 Free no-signup platform where creators publish their own single-file HTML games, visualizations, and interactive content. Paste a complete HTML file, get a shareable URL. Open source.
 
+### Oversteer  
+https://oversteer.net  
+Free browser rally and drift game with daily stages, ghost racing, and 52 cars. Runs without downloads or plugins.
+
 ### Elunvi Games  
 https://elunvi.fun/  
 Free browser games, including same-keyboard co-op, tower defense, and touch-friendly number puzzles. Each game page lists the controls and supported devices.
