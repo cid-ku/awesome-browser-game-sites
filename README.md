@@ -97,3 +97,7 @@ Free no-signup platform where creators publish their own single-file HTML games,
 ### Elunvi Games  
 https://elunvi.fun/  
 Free browser games, including same-keyboard co-op, tower defense, and touch-friendly number puzzles. Each game page lists the controls and supported devices.
+
+### GuessiLoop
+https://guessiloop.com/
+Free collection of 9 unlimited daily perception, angle-estimation, and trivia browser games (including Perceptle Unlimited and Guess the Angle) with zero login or downloads.
