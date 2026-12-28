@@ -97,3 +97,7 @@ Free no-signup platform where creators publish their own single-file HTML games,
 ### Elunvi Games  
 https://elunvi.fun/  
 Free browser games, including same-keyboard co-op, tower defense, and touch-friendly number puzzles. Each game page lists the controls and supported devices.
+
+### VibeGame.shop
+https://vibegame.shop/
+Handpicked AI and indie browser games with creator credits, controls, and device support listed for each game.
