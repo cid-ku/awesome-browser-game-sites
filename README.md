@@ -97,3 +97,7 @@ Free no-signup platform where creators publish their own single-file HTML games,
 ### Elunvi Games  
 https://elunvi.fun/  
 Free browser games, including same-keyboard co-op, tower defense, and touch-friendly number puzzles. Each game page lists the controls and supported devices.
+
+### Jom Niaga! Pasar Malam Simulator (jomniaga.app)
+https://jomniaga.app
+Free Malaysian 3D night-market browser game portal (original game by Zulhakimi Zambari) featuring Malay player guides, an 8-stall menu price reference, and interactive Ringgit/Sen change-making drills.
