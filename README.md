@@ -9,6 +9,10 @@ Curated list of popular online game sites with working links.
 
 ## Featured Browser Game Sites
 
+### Keypad Era
+https://xianliflc.github.io/java_port_games/index.en.html  
+Unofficial ports of old Java (J2ME) phone games, playable in the browser with on-screen keys.
+
 ### OtterGames
 https://ottergames.org
 
